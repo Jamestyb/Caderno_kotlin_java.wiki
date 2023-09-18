@@ -50,7 +50,7 @@
  }
 
 
-## A funções
+## As funções
 
 A função when() serve para aliviar o uso de muitos if() e else() no seu código, deixando-o mais limpo e facíl de ler
 
