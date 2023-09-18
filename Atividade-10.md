@@ -6,7 +6,7 @@
  }
 
 
-## Coloque a função que será executada:
+## Coloque na função que será executada:
  fun main() {
   
    println("digite um número de 1 a 7")
