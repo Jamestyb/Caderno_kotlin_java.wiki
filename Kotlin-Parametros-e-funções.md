@@ -1,6 +1,3 @@
-
-# Parametros e funções 
-
 ## Criação de funções 
 
 fun olaMundo(name: String, idade: Int){
